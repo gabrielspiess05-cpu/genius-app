@@ -5,7 +5,7 @@
  * Wichtig: Eine neue Version aktiviert sich NICHT von selbst. Die App fragt zuerst,
  * legt eine interne Sicherung an und schickt dann die Nachricht SKIP_WAITING.
  */
-const VERSION = '0.2.0-0d4fdb68e8';
+const VERSION = '0.3.0-928d240501';
 const CACHE = 'genius-' + VERSION;
 const PRECACHE = [
   "./",
